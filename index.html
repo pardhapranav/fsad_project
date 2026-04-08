@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>Fraud Banking System</title>
+
+  <!-- Icons -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+
+<div id="loginPage" class="screen active">
+  <div class="glass login-card">
+    <h2>📱 Login</h2>
+    <input id="phone" placeholder="Enter phone number">
+    <button onclick="login()">Continue</button>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" class="screen">
+
+  <nav>
+    <h2>💳 Fraud Intelligence</h2>
+    <button onclick="logout()">Logout</button>
+  </nav>
+
+  <!-- Top Info -->
+
+  <div class="top">
+    <div class="glass small">
+      <i class="fa-solid fa-wallet"></i> Balance: <span id="balance">₹0</span>
+    </div>
+
+```
+<div class="glass small" id="stats">
+  Stats
+</div>
+```
+
+  </div>
+
+  <!-- Image -->
+
+  <div class="img-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/2830/2830284.png">
+  </div>
+
+  <!-- Cards -->
+
+  <div class="container">
+
+```
+<!-- TRANSACTION -->
+<div class="glass card">
+  <h3><i class="fa-solid fa-money-bill-transfer"></i> Transaction</h3>
+  <input id="amount" type="number" placeholder="Enter amount">
+  <button onclick="analyze()">Analyze</button>
+  <button onclick="simulate()">Simulate Fraud</button>
+</div>
+
+<!-- RESULT -->
+<div class="glass card">
+  <h3><i class="fa-solid fa-shield-halved"></i> Fraud Detection</h3>
+  <div class="meter">
+    <div id="bar"></div>
+  </div>
+  <div id="result">
+  <h2 style="color:#4ade80;">0% RISK</h2>
+  <p>Waiting for transaction...</p>
+</div>
+    <p class="fade-text">No transaction yet</p>
+  </div>
+</div>
+
+<!-- HISTORY -->
+<div class="glass card">
+  <h3><i class="fa-solid fa-clock-rotate-left"></i> Activity</h3>
+  <div id="history">
+  <p class="fade-text">No transactions yet</p>
+</div>
+    <p class="fade-text">No activity yet</p>
+  </div>
+</div>
+```
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
